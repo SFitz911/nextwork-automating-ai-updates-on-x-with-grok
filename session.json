@@ -1,0 +1,25 @@
+{
+ "title": "Daily AI news digest from pasted posts (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "I follow two topics: small open-weight language models, and AI tools for teachers. When I paste posts, keep only those topics, and for each item give: a status (confirmed / single source / rumour), where the claim originally came from if the post says, and one line on why it matters to a high-school computing teacher."
+  },
+  {
+   "heading": "Today's pasted posts (made up)"
+  },
+  {
+   "say": "@labnotes: 'New 3B model beats last year's 7B on our maths set, weights on our site.'\n@edtechdaily: 'District in Ohio pilots AI marking assistant, says teachers save 2h/week (link to district press release).'\n@randomacct: 'Heard a big lab will release a 1B model that runs on phones next week.'\n@sportsfan: 'Great match last night.'\n@teachtools: 'Free quiz generator now exports to Google Forms.'"
+  },
+  {
+   "say": "Which of those would you not trust yet, and what would you check first?"
+  },
+  {
+   "heading": "Making it a daily habit"
+  },
+  {
+   "say": "Write the exact prompt I should paste every morning with that day's posts, so the answer stays under 150 words."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
